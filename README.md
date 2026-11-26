@@ -6,7 +6,8 @@ The plugin registers iZop's remote MCP endpoint at `https://www.izop.ai/api/agen
 
 Try: “List my connected accounts,” “What posts are scheduled this week?”, “Summarize my analytics,” or “Draft an Instagram post for my review.” Publishing and scheduling require approval.
 
-Support: support@izop.ai · https://www.izop.ai/help
+Publisher contact: guykogen@izop.ai · https://www.izop.ai/help
 Privacy: https://www.izop.ai/privacy · Terms: https://www.izop.ai/terms
 
 This repository contains public plugin metadata only. It contains no user credentials or hosted MCP implementation.
+
